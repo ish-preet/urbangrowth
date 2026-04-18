@@ -1,0 +1,12 @@
+name,type,status,city,budget,estimated_completion,impact_level,description,source_name,source_url
+Mohali Metro Phase 1,Metro/Rail,Planned,Mohali,₹6200 Cr,2029,High,Metro connectivity for Mohali and Chandigarh growth corridors.,Public Infra Snapshot,https://example.gov/metro/mohali
+Airport Road Upgrade,Road,Under Construction,Mohali,₹850 Cr,2027,Medium,Road widening and airport access improvements supporting Aerocity and IT City.,Public Infra Snapshot,https://example.gov/roads/mohali
+Chandigarh Smart Mobility Grid,Smart City,In Progress,Chandigarh,₹1900 Cr,2028,High,Transit integration and public realm upgrades around core commercial sectors.,Public Infra Snapshot,https://example.gov/smartcity/chandigarh
+Dwarka Expressway Completion,Expressway,Nearing Completion,Gurgaon,₹9000 Cr,2026,Very High,29 km expressway driving housing and logistics absorption across emerging Gurgaon sectors.,Public Infra Snapshot,https://example.gov/roads/gurgaon
+Global City Gurgaon,Mixed Use,In Progress,Gurgaon,₹4000 Cr,2029,High,Integrated commercial and social infrastructure project for New Gurgaon.,Public Infra Snapshot,https://example.gov/urban/gurgaon
+Jewar International Airport,Airport,Under Construction,Noida,₹29560 Cr,2027,Very High,Upcoming international airport catalyzing land and township demand along Yamuna Expressway.,Public Infra Snapshot,https://example.gov/airport/jewar
+Noida Film City,Entertainment,Planned,Noida,₹10000 Cr,2029,Medium,Mixed media and commercial district improving long-term ecosystem depth.,Public Infra Snapshot,https://example.gov/filmcity/noida
+Bengaluru Suburban Rail,Metro/Rail,Under Construction,Bangalore,₹23000 Cr,2028,High,Regional rail improving airport and eastern corridor accessibility.,Public Infra Snapshot,https://example.gov/rail/bengaluru
+Peripheral Ring Road,Road,Planned,Bangalore,₹21000 Cr,2030,High,Ring road connection supporting Sarjapur and North Bangalore travel times.,Public Infra Snapshot,https://example.gov/roads/bengaluru
+Pune Metro Line 3,Metro/Rail,Under Construction,Pune,₹11420 Cr,2027,High,Hinjewadi to Shivajinagar metro corridor supporting west Pune absorption.,Public Infra Snapshot,https://example.gov/metro/pune
+Pune Ring Road,Road,Planned,Pune,₹26000 Cr,2030,High,Regional ring road unlocking peripheral residential and logistics nodes.,Public Infra Snapshot,https://example.gov/roads/pune

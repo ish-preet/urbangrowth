@@ -1,0 +1,85 @@
+services:
+  db:
+    image: postgres:15-alpine
+    container_name: urbangrowth_db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: urbangrowth
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./database/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d urbangrowth"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+    networks:
+      - urbangrowth_net
+    restart: unless-stopped
+
+  ml-service:
+    build:
+      context: ./ml-service
+    container_name: urbangrowth_ml
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./ml-service/artifacts:/app/artifacts
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health').read()"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    networks:
+      - urbangrowth_net
+    restart: unless-stopped
+
+  backend:
+    build:
+      context: ./backend
+    container_name: urbangrowth_backend
+    ports:
+      - "8080:8080"
+    environment:
+      - SPRING_DATASOURCE_URL=jdbc:postgresql://db:5432/urbangrowth
+      - SPRING_DATASOURCE_USERNAME=postgres
+      - SPRING_DATASOURCE_PASSWORD=postgres
+      - SPRING_JPA_HIBERNATE_DDL_AUTO=update
+      - APP_ML_SERVICE_URL=http://ml-service:8000
+      - APP_CORS_ALLOWED_ORIGINS=http://localhost:3000,http://localhost:5173,http://localhost
+    depends_on:
+      db:
+        condition: service_healthy
+      ml-service:
+        condition: service_started
+    healthcheck:
+      test: ["CMD-SHELL", "wget --quiet --tries=1 --spider http://localhost:8080/actuator/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    networks:
+      - urbangrowth_net
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./frontend
+    container_name: urbangrowth_frontend
+    ports:
+      - "80:80"
+    depends_on:
+      backend:
+         condition: service_healthy
+    networks:
+      - urbangrowth_net
+    restart: unless-stopped
+
+networks:
+  urbangrowth_net:
+    driver: bridge
+
+volumes:
+  postgres_data:

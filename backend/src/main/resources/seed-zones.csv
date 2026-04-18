@@ -1,0 +1,25 @@
+city,area,latitude,longitude,property_type,buy_price,rent_price,listings,under_construction,ready_to_move,builder_activity,demand_score,price_trend_12m,price_trend_24m,distance_metro,distance_airport,distance_highway,data_source
+Mohali,Sector 74,30.6830,76.7310,Apartment,5200,16500,42,18,24,High,85,12.4,28.2,1.5,7.8,1.0,seed-zones
+Mohali,Sector 88,30.6750,76.7400,Apartment,5500,22000,55,25,30,Very High,92,15.8,35.6,0.8,6.5,0.5,seed-zones
+Mohali,Aerocity,30.6650,76.7350,Villa,6200,25000,38,15,23,High,88,13.6,31.4,1.2,4.5,0.3,seed-zones
+Mohali,IT City,30.6580,76.7280,Apartment,4800,14000,62,35,27,Very High,90,14.8,33.7,2.0,5.8,0.8,seed-zones
+Chandigarh,Sector 43,30.7280,76.7600,Apartment,12800,32000,20,5,15,Medium,62,6.5,14.0,1.5,10.0,2.8,seed-zones
+Chandigarh,Manimajra,30.7150,76.8050,Apartment,7500,18000,35,15,20,High,70,9.8,21.6,2.0,8.0,1.0,seed-zones
+Chandigarh,IT Park,30.7395,76.8200,Commercial,9800,28000,22,10,12,High,76,10.2,23.9,2.8,7.5,1.6,seed-zones
+Chandigarh,Sector 17,30.7415,76.7838,Commercial,18500,45000,12,2,10,Low,60,4.1,9.2,0.5,12.0,4.0,seed-zones
+Gurgaon,Dwarka Expressway,28.4450,76.9900,Apartment,8500,22000,120,80,40,Very High,95,18.6,42.8,2.5,10.0,0.1,seed-zones
+Gurgaon,New Gurgaon Sector 83,28.3880,76.9650,Apartment,6200,15000,88,52,36,Very High,86,16.2,37.0,4.5,9.0,0.2,seed-zones
+Gurgaon,Golf Course Extension Road,28.4220,77.0610,Luxury,11800,36000,34,10,24,High,74,8.8,20.1,1.8,16.0,0.8,seed-zones
+Gurgaon,Sohna Road,28.3900,77.0650,Apartment,6800,16000,75,40,35,Very High,80,14.1,31.6,4.0,20.0,0.5,seed-zones
+Noida,Sector 150,28.4650,77.4250,Apartment,7200,18000,85,50,35,Very High,82,14.0,31.0,3.0,25.0,0.5,seed-zones
+Noida,Greater Noida West,28.5700,77.4200,Apartment,4500,11000,110,70,40,Very High,70,10.6,24.8,5.0,30.0,1.5,seed-zones
+Noida,Yamuna Expressway,28.4500,77.5200,Plot,3800,8000,65,45,20,Very High,94,20.5,46.0,8.0,5.0,0.1,seed-zones
+Noida,Sector 79,28.5400,77.3850,Apartment,7500,20000,30,12,18,Medium,71,9.2,21.5,1.0,27.0,0.5,seed-zones
+Bangalore,Sarjapur Road,12.8680,77.7820,Apartment,6500,22000,80,45,35,Very High,84,13.8,30.9,3.5,45.0,1.5,seed-zones
+Bangalore,Whitefield,12.9698,77.7500,Apartment,7500,25000,65,30,35,Very High,76,11.0,25.0,1.0,38.0,2.0,seed-zones
+Bangalore,Devanahalli,13.2462,77.7117,Plot,4200,10000,50,35,15,High,85,17.2,40.1,5.0,3.0,0.5,seed-zones
+Bangalore,Thanisandra,13.0700,77.6350,Apartment,5500,16000,70,40,30,Very High,86,15.2,34.4,2.0,18.0,1.0,seed-zones
+Pune,Hinjewadi,18.5912,73.7389,Apartment,7200,22000,72,35,37,Very High,81,12.6,28.0,2.0,28.0,1.0,seed-zones
+Pune,Wakad,18.5975,73.7611,Apartment,6700,19000,58,24,34,High,78,11.5,26.1,1.8,23.0,0.7,seed-zones
+Pune,Kharadi,18.5518,73.9476,Apartment,7800,24000,48,22,26,High,79,12.1,27.0,4.0,8.0,1.2,seed-zones
+Pune,Talegaon Dabhade,18.7200,73.6700,Plot,3900,9000,44,30,14,High,69,9.6,21.9,6.0,31.0,0.4,seed-zones
